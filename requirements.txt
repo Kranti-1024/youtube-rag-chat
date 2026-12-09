@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-text-splitters
+langchain-community
+langchain-chroma
+langchain-groq
+langchain-huggingface
+sentence-transformers
+langchain-openai
+youtube-transcript-api
+python-dotenv
+streamlit
